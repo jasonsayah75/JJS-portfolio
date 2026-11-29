@@ -80,8 +80,8 @@ const OPTIMIZED = {
       "src": "images/opt/resume-preview-960.webp"
     },
     {
-      "w": 1200,
-      "src": "images/opt/resume-preview-1200.webp"
+      "w": 1224,
+      "src": "images/opt/resume-preview-1224.webp"
     }
   ]
 };

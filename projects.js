@@ -140,9 +140,9 @@ const PROJECTS = [
 const SITE_CONFIG = {
   name: "Jason Sayah",
   siteTitle: "Jason Sayah - Mechanical Engineer",
-  linkedIn: "https://www.linkedin.com/in/your-profile/",
-  email: "you@example.com",
-  phone: "555-555-5555",
+  linkedIn: "https://www.linkedin.com/in/jason-sayah/",
+  email: "jsnsayah@bu.edu",
+  phone: "781-738-6554",
   resumeFile: "images/resume/resume.pdf",   // Put your resume PDF here
   aboutText: "I'm building this portfolio from a shared engineering template. Replace this bio with a short introduction to who you are, what you study or work on, and the kinds of projects you care about.",
   heroImages: [
