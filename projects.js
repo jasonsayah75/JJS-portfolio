@@ -106,28 +106,83 @@ function imgTag(entry, role, alt, extraClass, highPriority) {
 }
 
 const PROJECTS = [
-  // Delete this example and replace with your real projects.
   {
-    id: "example-project",
-    title: "Example Project",
-    subtitle: "Replace this with your first project",
-    thumbnail: "images/example-project/thumb.jpg",
-    heroTitle: "Example Project",
+    id: "treatturbine",
+    title: "The TreatTurbine",
+    subtitle: "An open-source autonomous treat delivery drone for wildlife conservation",
+    thumbnail: "images/treatturbine/thumb.jpg",
+    heroTitle: "The TreatTurbine",
     sections: [
       {
-        heading: "The Problem",
-        text: "Describe the problem you set out to solve. Who was it for, what constraints did you have, and why did it matter?"
+        heading: "Overview",
+        text: "Project write-up coming soon. Replace this text and the placeholder photos with your TreatTurbine story, process, and results."
       },
       {
-        heading: "The Solution",
+        heading: "Gallery",
         images: [
-          "images/example-project/photo-1.jpg",
-          "images/example-project/photo-2.jpg"
+          "images/treatturbine/photo-1.jpg",
+          "images/treatturbine/photo-2.jpg"
         ]
+      }
+    ]
+  },
+  {
+    id: "crophopper",
+    title: "The Crophopper",
+    subtitle: "A conceptual design for a new agricultural sprayer and firefighter aircraft",
+    thumbnail: "images/crophopper/thumb.jpg",
+    heroTitle: "The Crophopper",
+    sections: [
+      {
+        heading: "Overview",
+        text: "Project write-up coming soon. Replace this text and the placeholder photos with your Crophopper concept, design choices, and outcomes."
       },
       {
-        heading: "Outcome",
-        text: "Summarize what you built, what you learned, and the result. Swap the placeholder images in images/example-project/ for your own photos, then update the paths above."
+        heading: "Gallery",
+        images: [
+          "images/crophopper/photo-1.jpg",
+          "images/crophopper/photo-2.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    id: "coin-collector",
+    title: "Coin Collecting Robot",
+    subtitle: "Hackathon 2nd Place Winner",
+    thumbnail: "images/coin-collector/thumb.jpg",
+    heroTitle: "Coin Collecting Robot",
+    sections: [
+      {
+        heading: "Overview",
+        text: "Project write-up coming soon. Replace this text and the placeholder photos with your hackathon robot story, design iterations, and competition results."
+      },
+      {
+        heading: "Gallery",
+        images: [
+          "images/coin-collector/photo-1.jpg",
+          "images/coin-collector/photo-2.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    id: "chessinator",
+    title: "Chess-inator",
+    subtitle: "A chess-playing robot that manipulates pieces around a physical board",
+    thumbnail: "images/chessinator/thumb.jpg",
+    heroTitle: "Chess-inator",
+    sections: [
+      {
+        heading: "Overview",
+        text: "Project write-up coming soon. Replace this text and the placeholder photos with your Chess-inator design, mechanism details, and results."
+      },
+      {
+        heading: "Gallery",
+        images: [
+          "images/chessinator/photo-1.jpg",
+          "images/chessinator/photo-2.jpg"
+        ]
       }
     ]
   }
