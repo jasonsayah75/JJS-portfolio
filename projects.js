@@ -110,7 +110,7 @@ const PROJECTS = [
     id: "treatturbine",
     title: "The TreatTurbine",
     subtitle: "An open-source autonomous treat delivery drone for wildlife conservation",
-    thumbnail: "images/treatturbine/thumb.jpg",
+    thumbnail: "images/treatturbine/treatturbine-thumb.jpg",
     heroTitle: "The TreatTurbine",
     sections: [
       {
@@ -120,8 +120,8 @@ const PROJECTS = [
       {
         heading: "Gallery",
         images: [
-          "images/treatturbine/photo-1.jpg",
-          "images/treatturbine/photo-2.jpg"
+          "images/treatturbine/treatturbine-1.jpg",
+          "images/treatturbine/treatturbine-2.jpg"
         ]
       }
     ]
@@ -130,7 +130,7 @@ const PROJECTS = [
     id: "crophopper",
     title: "The Crophopper",
     subtitle: "A conceptual design for a new agricultural sprayer and firefighter aircraft",
-    thumbnail: "images/crophopper/thumb.jpg",
+    thumbnail: "images/crophopper/crophopper-thumb.jpg",
     heroTitle: "The Crophopper",
     sections: [
       {
@@ -140,8 +140,8 @@ const PROJECTS = [
       {
         heading: "Gallery",
         images: [
-          "images/crophopper/photo-1.jpg",
-          "images/crophopper/photo-2.jpg"
+          "images/crophopper/crophopper-1.jpg",
+          "images/crophopper/crophopper-2.jpg"
         ]
       }
     ]
@@ -150,7 +150,7 @@ const PROJECTS = [
     id: "coin-collector",
     title: "Coin Collecting Robot",
     subtitle: "Hackathon 2nd Place Winner",
-    thumbnail: "images/coin-collector/thumb.jpg",
+    thumbnail: "images/coin-collector/coin-collector-thumb.jpg",
     heroTitle: "Coin Collecting Robot",
     sections: [
       {
@@ -160,8 +160,8 @@ const PROJECTS = [
       {
         heading: "Gallery",
         images: [
-          "images/coin-collector/photo-1.jpg",
-          "images/coin-collector/photo-2.jpg"
+          "images/coin-collector/coin-collector-1.jpg",
+          "images/coin-collector/coin-collector-2.jpg"
         ]
       }
     ]
@@ -170,7 +170,7 @@ const PROJECTS = [
     id: "chessinator",
     title: "Chess-inator",
     subtitle: "A chess-playing robot that manipulates pieces around a physical board",
-    thumbnail: "images/chessinator/thumb.jpg",
+    thumbnail: "images/chessinator/chessinator-thumb.jpg",
     heroTitle: "Chess-inator",
     sections: [
       {
@@ -180,8 +180,8 @@ const PROJECTS = [
       {
         heading: "Gallery",
         images: [
-          "images/chessinator/photo-1.jpg",
-          "images/chessinator/photo-2.jpg"
+          "images/chessinator/chessinator-1.jpg",
+          "images/chessinator/chessinator-2.jpg"
         ]
       }
     ]
