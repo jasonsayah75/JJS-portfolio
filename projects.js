@@ -199,9 +199,11 @@ const SITE_CONFIG = {
   email: "jsnsayah@bu.edu",
   phone: "781-738-6554",
   resumeFile: "images/resume/resume.pdf",   // Put your resume PDF here
-  aboutText: "I'm building this portfolio from a shared engineering template. Replace this bio with a short introduction to who you are, what you study or work on, and the kinds of projects you care about.",
+  aboutText: "I am a mechanical engineer searching for my next role and challenge. I graduated from Boston University's engineering program with an aerospace concentration and have industry experience in manufacturing and product design. I also bring technical experience in prototyping, data analysis, and electromechanical design.",
   heroImages: [
-    "images/hero/hero-1.jpg",
-    "images/hero/hero-2.jpg"
+    // Outdoor with drones — bias crop toward face/upper body
+    { src: "images/hero/hero-1.jpg", focus: "50% 18%" },
+    // Workshop with robot — keep face and the robot in frame
+    { src: "images/hero/hero-2.jpg", focus: "50% 28%" }
   ]
 };

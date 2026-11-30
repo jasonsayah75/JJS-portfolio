@@ -136,8 +136,8 @@ const OPTIMIZED = {
       "src": "images/opt/hero-1-960.webp"
     },
     {
-      "w": 1200,
-      "src": "images/opt/hero-1-1200.webp"
+      "w": 1440,
+      "src": "images/opt/hero-1-1440.webp"
     }
   ],
   "images/hero/hero-2.jpg": [
@@ -150,8 +150,8 @@ const OPTIMIZED = {
       "src": "images/opt/hero-2-960.webp"
     },
     {
-      "w": 1200,
-      "src": "images/opt/hero-2-1200.webp"
+      "w": 1597,
+      "src": "images/opt/hero-2-1597.webp"
     }
   ],
   "images/resume/resume-preview.jpg": [
