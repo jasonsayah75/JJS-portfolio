@@ -114,14 +114,41 @@ const PROJECTS = [
     heroTitle: "The TreatTurbine",
     sections: [
       {
-        heading: "Overview",
-        text: "Project write-up coming soon. Replace this text and the placeholder photos with your TreatTurbine story, process, and results."
+        heading: "The Problem",
+        text: "Alveus Sanctuary asked us to increase engagement between their global online audience and their wolfdogs by enabling viewer-triggered treat \"airdrops\" by drone. Over a two semester capstone project, our team of five needed to design, build, and deploy a complete system focussed on the five main requirements of safety, reliability, ease of operation, autonomy, and showiness."
       },
       {
-        heading: "Gallery",
+        heading: "The Solution",
+        text: "Below you can see the designed payload system integrated with an off the shelf hexacopter that we added video and GPS subsystems to.",
+        carousel: [
+          "images/treatturbine/treatturbine-2.jpg",
+          "images/treatturbine/treatturbine-drone-isometric.png",
+          "images/treatturbine/treatturbine-isometric.png",
+          "images/treatturbine/treatturbine-top-down.png",
+          "images/treatturbine/treatturbine-drawing.png",
+          "images/treatturbine/treatturbine-1.jpg"
+        ]
+      },
+      {
+        heading: "Live for the World",
+        video: "https://www.youtube.com/watch?v=TzSdpMenv9s"
+      },
+      {
+        heading: "Design Challenges"
+      },
+      {
+        heading: "Testing",
+        carousel: [
+          "images/treatturbine/treatturbine-4.jpg",
+          "images/treatturbine/treatturbine-3.jpg",
+          { src: "images/treatturbine/treatturbine-snow-test.jpg", focus: "50% 30%" }
+        ]
+      },
+      {
+        heading: "Outcome",
         images: [
-          "images/treatturbine/treatturbine-1.jpg",
-          "images/treatturbine/treatturbine-2.jpg"
+          "images/treatturbine/treatturbine-5.jpg",
+          { src: "images/treatturbine/treatturbine-dog.jpg", focus: "50% 40%" }
         ]
       }
     ]

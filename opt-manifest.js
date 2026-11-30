@@ -196,6 +196,118 @@ const OPTIMIZED = {
       "src": "images/opt/treatturbine-2-1600.webp"
     }
   ],
+  "images/treatturbine/treatturbine-3.jpg": [
+    {
+      "w": 640,
+      "src": "images/opt/treatturbine-3-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "images/opt/treatturbine-3-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "images/opt/treatturbine-3-1600.webp"
+    }
+  ],
+  "images/treatturbine/treatturbine-4.jpg": [
+    {
+      "w": 640,
+      "src": "images/opt/treatturbine-4-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "images/opt/treatturbine-4-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "images/opt/treatturbine-4-1600.webp"
+    }
+  ],
+  "images/treatturbine/treatturbine-5.jpg": [
+    {
+      "w": 640,
+      "src": "images/opt/treatturbine-5-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "images/opt/treatturbine-5-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "images/opt/treatturbine-5-1600.webp"
+    }
+  ],
+  "images/treatturbine/treatturbine-dog.jpg": [
+    {
+      "w": 640,
+      "src": "images/opt/treatturbine-dog-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "images/opt/treatturbine-dog-960.webp"
+    },
+    {
+      "w": 1440,
+      "src": "images/opt/treatturbine-dog-1440.webp"
+    }
+  ],
+  "images/treatturbine/treatturbine-drawing.png": [
+    {
+      "w": 640,
+      "src": "images/opt/treatturbine-drawing-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "images/opt/treatturbine-drawing-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "images/opt/treatturbine-drawing-1600.webp"
+    }
+  ],
+  "images/treatturbine/treatturbine-drone-isometric.png": [
+    {
+      "w": 640,
+      "src": "images/opt/treatturbine-drone-isometric-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "images/opt/treatturbine-drone-isometric-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "images/opt/treatturbine-drone-isometric-1600.webp"
+    }
+  ],
+  "images/treatturbine/treatturbine-isometric.png": [
+    {
+      "w": 640,
+      "src": "images/opt/treatturbine-isometric-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "images/opt/treatturbine-isometric-960.webp"
+    },
+    {
+      "w": 1528,
+      "src": "images/opt/treatturbine-isometric-1528.webp"
+    }
+  ],
+  "images/treatturbine/treatturbine-snow-test.jpg": [
+    {
+      "w": 640,
+      "src": "images/opt/treatturbine-snow-test-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "images/opt/treatturbine-snow-test-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "images/opt/treatturbine-snow-test-1600.webp"
+    }
+  ],
   "images/treatturbine/treatturbine-thumb.jpg": [
     {
       "w": 640,
@@ -206,8 +318,22 @@ const OPTIMIZED = {
       "src": "images/opt/treatturbine-thumb-960.webp"
     },
     {
+      "w": 1503,
+      "src": "images/opt/treatturbine-thumb-1503.webp"
+    }
+  ],
+  "images/treatturbine/treatturbine-top-down.png": [
+    {
+      "w": 640,
+      "src": "images/opt/treatturbine-top-down-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "images/opt/treatturbine-top-down-960.webp"
+    },
+    {
       "w": 1600,
-      "src": "images/opt/treatturbine-thumb-1600.webp"
+      "src": "images/opt/treatturbine-top-down-1600.webp"
     }
   ]
 };
