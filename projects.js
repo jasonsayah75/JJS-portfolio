@@ -131,6 +131,7 @@ const PROJECTS = [
       },
       {
         heading: "Live for the World",
+        text: "This video showcases our team's first live flights, audience reactions, and a project overview from the perspective of Alveus Sanctuary.",
         video: "https://www.youtube.com/watch?v=TzSdpMenv9s"
       },
       {
@@ -141,14 +142,14 @@ const PROJECTS = [
         carousel: [
           "images/treatturbine/treatturbine-4.jpg",
           "images/treatturbine/treatturbine-3.jpg",
-          { src: "images/treatturbine/treatturbine-snow-test.jpg", focus: "50% 30%" }
+          { src: "images/treatturbine/treatturbine-dog.jpg", focus: "50% 40%" }
         ]
       },
       {
         heading: "Outcome",
         images: [
           "images/treatturbine/treatturbine-5.jpg",
-          { src: "images/treatturbine/treatturbine-dog.jpg", focus: "50% 40%" }
+          { src: "images/treatturbine/treatturbine-snow-test.jpg", focus: "50% 30%" }
         ]
       }
     ]
