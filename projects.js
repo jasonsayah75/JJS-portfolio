@@ -115,7 +115,7 @@ const PROJECTS = [
     sections: [
       {
         heading: "The Problem",
-        text: "Alveus Sanctuary, an online wildlife sanctuary in Texas, asked us to increase engagement between their global online audience and their wolfdogs by enabling viewer-triggered treat \"airdrops\" by drone. Over a two semester capstone project, our team of five needed to design, build, and deploy a complete system focussed on the five main requirements of safety, reliability, ease of operation, autonomy, and showiness."
+        text: "Alveus Sanctuary, an online wildlife sanctuary in Texas, asked us to increase engagement between their global online audience and their wolfdogs by enabling viewer-triggered treat \"airdrops\" by drone. Over a two semester capstone project, our team of five needed to design, build, and deploy a complete system focused on the five main requirements of safety, reliability, ease of operation, autonomy, and showiness."
       },
       {
         heading: "The Solution",
