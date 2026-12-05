@@ -115,7 +115,7 @@ const PROJECTS = [
     sections: [
       {
         heading: "The Problem",
-        text: "Alveus Sanctuary, an online wildlife sanctuary in Texas, asked us to increase engagement between their global online audience and their wolfdogs by enabling viewer-triggered treat \"airdrops\" by drone. Over a two semester capstone project, our team of five needed to design, build, and deploy a complete system focused on the five main requirements of safety, reliability, ease of operation, autonomy, and showiness."
+        text: "Alveus Sanctuary asked us to increase engagement between their global online audience and their wolfdogs by enabling viewer-triggered treat \"airdrops\" by drone. Over a two semester capstone project, our team of five needed to design, build, and deploy a complete system focussed on the five main requirements of safety, reliability, ease of operation, autonomy, and showiness."
       },
       {
         heading: "The Solution",
@@ -135,7 +135,8 @@ const PROJECTS = [
         video: "https://www.youtube.com/watch?v=TzSdpMenv9s"
       },
       {
-        heading: "Design Challenges"
+        heading: "Design Challenges",
+        text: "The first challenge our team needed to tackle was developing the actual treat-dispensing mechanism (TreatTurbine). The final design is a partitioned drum that can be indexed using a simple servo and TPU ring to incrementally drop treats. Using a custom 3D printed arm, the servo can strike one tooth of the ring to advance the drum and then slip back over the tooth to prepare for the next action. This allows for continuous rotation from a 90-degree servo. As the TPU ring or servo arm wears out, they can be easily replaced. To ensure the servo accurately rotates the drum, we embedded magnets into the upper and lower halves of the compartments to create a snapping effect during each movement. This made our indexing over 99% reliable through 500 ambient temperature cycles and showed no signs of degradation after 4+ hours in a heated chamber.\n\nIn parallel to the development of the TreatTurbine, our team built an open-source drone airframe (S550) and increased its functionality using a Pixhawk flight controller, ArduPilot, a GPS module, a video transmission system, and custom carrying rails for the TreatTurbine to be mounted on. In total, the drone had three radio links: the manual controller at 2.4 GHz, telemetry at 900 MHz, and the Walksnail video transmitter at 5.8 GHz.\n\nThe final piece of the project, which has unfortunately been delayed in development due to external circumstances, is for Alveus to build out the audience-facing trigger. This will allow Twitch viewers to make a donation and launch the drone in real time."
       },
       {
         heading: "Testing",
